@@ -1,0 +1,27 @@
+{
+  "name": "codex-agent-sdk-deepseek",
+  "version": "1.0.0",
+  "description": "Run the OpenAI Codex agent SDK with DeepSeek using project-local configuration.",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "check": "node --check index.mjs && node -e \"JSON.parse(require('node:fs').readFileSync('deepseek-models.json', 'utf8'))\"",
+    "test": "npm run check"
+  },
+  "keywords": [],
+  "author": "li-zhixin",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/li-zhixin/codex-agent-sdk-deepseek.git"
+  },
+  "homepage": "https://github.com/li-zhixin/codex-agent-sdk-deepseek#readme",
+  "bugs": {
+    "url": "https://github.com/li-zhixin/codex-agent-sdk-deepseek/issues"
+  },
+  "type": "module",
+  "dependencies": {
+    "@openai/codex-sdk": "^0.146.1",
+    "dotenv": "^17.4.2"
+  }
+}
